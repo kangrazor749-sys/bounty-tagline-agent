@@ -21,3 +21,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Entry: a confident bounty-agent tagline — read the brief, ship the proof, and let the leaderboard results speak.
